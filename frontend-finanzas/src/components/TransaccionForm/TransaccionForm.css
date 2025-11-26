@@ -1,0 +1,163 @@
+.transaccion-form .form-card {
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.transaccion-form .form-card-header {
+  padding: 1.25rem 1.75rem;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.transaccion-form .form-card-title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #1f2937;
+  margin: 0;
+  display: flex;
+  align-items: center;
+}
+
+.transaccion-form .form-card-body {
+  padding: 1.75rem 1.75rem;
+}
+
+.transaccion-form .form-group {
+  margin-bottom: 1.5rem;
+}
+
+.transaccion-form .form-label {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 0.5rem;
+}
+
+.transaccion-form .type-selector {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+}
+
+.transaccion-form .type-option {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.875rem 1rem;
+  border: 2px solid #e5e7eb;
+  border-radius: 12px;
+  background: #ffffff;
+  color: #6b7280;
+  font-weight: 500;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.transaccion-form .type-option:hover {
+  border-color: #3b82f6;
+  background: #f8fafc;
+}
+
+.transaccion-form .type-option.active {
+  border-color: #3b82f6;
+  background: #e0f2fe;
+  color: #3b82f6;
+  font-weight: 600;
+}
+
+.transaccion-form .form-select,
+.transaccion-form .form-input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  font-size: 0.875rem;
+  color: #1f2937;
+  background: #ffffff;
+  transition: all 0.2s;
+}
+
+.transaccion-form .form-select:focus,
+.transaccion-form .form-input:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.transaccion-form .monto-input-wrapper {
+  position: relative;
+}
+
+.transaccion-form .monto-preview {
+  margin-top: 0.5rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: #3b82f6;
+}
+
+.transaccion-form .form-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 2rem;
+}
+
+.transaccion-form .btn-submit {
+  width: 100%;
+  padding: 0.875rem 1.25rem;
+  border: none;
+  border-radius: 12px;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.transaccion-form .btn-submit.btn-primary {
+  background: #3b82f6;
+  color: #ffffff;
+}
+
+.transaccion-form .btn-submit.btn-primary:hover {
+  background: #2563eb;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
+}
+
+.transaccion-form .btn-submit.btn-edit {
+  background: #fbbf24;
+  color: #ffffff;
+}
+
+.transaccion-form .btn-submit.btn-edit:hover {
+  background: #f59e0b;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(251, 191, 36, 0.3);
+}
+
+.transaccion-form .btn-cancel {
+  width: 100%;
+  padding: 0.875rem 1.25rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  background: #ffffff;
+  color: #6b7280;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.transaccion-form .btn-cancel:hover {
+  background: #f8fafc;
+  border-color: #cbd5e1;
+}
+
+@media (max-width: 768px) {
+  .transaccion-form .type-selector {
+    grid-template-columns: 1fr;
+  }
+}

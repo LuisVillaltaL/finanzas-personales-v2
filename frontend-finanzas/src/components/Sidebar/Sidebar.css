@@ -1,0 +1,47 @@
+.sidebar {
+  background-color: #1e3a8a;
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.15);
+  transition: left 0.3s ease;
+  z-index: 1050;
+}
+
+.sidebar .nav-link {
+  color: #f1f1f1;
+  border-radius: 8px;
+  padding: 0.6rem 0.9rem;
+  font-size: 0.95rem;
+  display: flex;
+  align-items: center;
+  transition: all 0.2s ease;
+}
+
+.sidebar .nav-link.active {
+  background-color: #ffffff;
+  color: #1e3a8a !important;
+  font-weight: 600;
+}
+
+.sidebar .nav-link:hover {
+  background-color: #0d6efd;
+  color: #fff;
+  transform: translateX(2px);
+}
+
+.sidebar .btn:hover {
+  background-color: #fff;
+  color: #1e3a8a;
+  transform: scale(1.03);
+}
+
+@media (max-width: 992px) {
+  .sidebar {
+    left: -240px;
+  }
+
+  .sidebar.open {
+    left: 0;
+  }
+}
+
+
+

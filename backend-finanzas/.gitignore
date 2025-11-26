@@ -1,0 +1,14 @@
+# Node modules
+node_modules/
+
+# Archivos .env
+.env
+
+# Archivos de logs
+*.log
+
+# Carpeta de caché de VSCode
+.vscode/
+
+# Fotos de perfil subidas
+uploads/
